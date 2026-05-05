@@ -370,7 +370,7 @@ export default function Navbar() {
           {/* ── Right: preview panel — fixed height to prevent layout shift ── */}
           <div className="w-72 flex-shrink-0 p-6 flex flex-col" style={{ height: "280px" }}>
             {(() => {
-              const preview = (hoveredActivity && activityPreviewMap[hoveredActivity]) ?? defaultActivityPreview;
+              const preview: ActivityPreview = (hoveredActivity ? activityPreviewMap[hoveredActivity] : undefined) ?? defaultActivityPreview;
               return (
                 <>
                   {/* Decorative glow card */}
